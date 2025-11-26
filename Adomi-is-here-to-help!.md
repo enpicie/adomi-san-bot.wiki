@@ -8,7 +8,8 @@ Welcome to Adomin's wiki!
 These commands require the caller to have the "Organizer" role determined by server admins when setting up Adomin.
 
 ### Event Setup
-- `/set-participant-role` - Provide a role to assign to event participants when they check-in
+- `/set-participant-role` - Provide a role to assign to event participants when they check-in that can be used to ping users during events
+  - Can set option `remove_role` to True to remove the role so participants no longer receive a role on check-in
 - `/get-registered-startgg` - Provide a start.gg Event url, and Adomin will load event entrants into the list of registered users
 
 ## Check-in and Registration Management
