@@ -25,7 +25,9 @@ These commands require the caller to have the "Organizer" role determined by ser
 **These commands require the caller to have Discord's "Manage Server" permission.**
 - `/setup-server` - Sets up the server for Adomin to start working with it
   - **Only needs to be called once!**
-  - Must provide an "Organizer" role that will be required for commands that...
+  - Must provide an role for `organizer_role` that will be required for commands that...
     - Clear data
     - Ping users
     - Setup event data such as Participant role and announcement messages
+- `/set-organizer-role` - Changes the role designated as the Organizer role
+  - Setting an organizer role is required when calling `/setup-server`, so this is only useful if you want to change the role
