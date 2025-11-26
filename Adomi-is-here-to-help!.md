@@ -1,1 +1,31 @@
-Welcome to the Adomin's wiki!
+Welcome to Adomin's wiki!
+
+## Participant Commands
+
+- `/check-in` - Counts you as checked-in and gives you the designated "Participant" role if an Organizer has set one
+
+## Organizer Commands
+These commands require the caller to have the "Organizer" role determined by server admins when setting up Adomin.
+
+### Event Setup
+- `/set-participant-role` - Provide a role to assign to event participants when they check-in
+- `/get-registered-startgg` - Provide a start.gg Event url, and Adomin will load event entrants into the list of registered users
+
+## Check-in and Registration Management
+- `/show-check-ins` - Shows a list of all currently checked-in users
+- `/show-registered` - Shows a list of all currently registered users
+- `/show-not-checked-in` - Shows a list of all users currently registered but not yet checked-in and shows users checked-in but not yet registered
+  - Option `ping_users` can be set to "True" to ping and notify all users in the list
+  - Default behavior is to **not ping**
+
+- `/clear-check-ins` - Clears the list of checked-in users and removes the Participant role from them
+- `/clear-registered` - Clears the list of registered users
+
+## Setup Commands
+**These commands require the caller to have Discord's "Manage Server" permission.**
+- `/setup-server` - Sets up the server for Adomin to start working with it
+  - **Only needs to be called once!**
+  - Must provide an "Organizer" role that will be required for commands that...
+    - Clear data
+    - Ping users
+    - Setup event data such as Participant role and announcement messages
