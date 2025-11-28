@@ -11,6 +11,8 @@ These commands require the caller to have the "Organizer" role determined by ser
 - `/set-participant-role` - Provide a role to assign to event participants when they check-in that can be used to ping users during events
   - Can set option `remove_role` to True to remove the role so participants no longer receive a role on check-in
 - `/get-registered-startgg` - Provide a start.gg Event url, and Adomin will load event entrants into the list of registered users
+- `/toggle-check-in` - Starts or Ends check-ins to allow or reject new check-ins respectively
+  - Choose "Start" to allow Adomin to accept check-ins, and choose "End" to stop her from accepting more
 
 ## Check-in and Registration Management
 - `/show-check-ins` - Shows a list of all currently checked-in users
