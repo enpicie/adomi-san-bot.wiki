@@ -1,5 +1,7 @@
 Welcome to Adomin's wiki!
 
+Use `/help` to get some basic help in chat!
+
 ## Participant Commands
 
 - `/check-in` - Counts you as checked-in and gives you the designated "Participant" role if an Organizer has set one
@@ -15,6 +17,7 @@ These commands require the caller to have the "Organizer" role determined by ser
   - Choose "Start" to allow Adomin to accept check-ins, and choose "End" to stop her from accepting more
 
 ## Check-in and Registration Management
+- `/toggle-check-in` - Pass "Start" or "End" state to start or end check-ins, which tells Adomin to start or stop accepting new check-ins
 - `/show-check-ins` - Shows a list of all currently checked-in users
 - `/show-registered` - Shows a list of all currently registered users
 - `/show-not-checked-in` - Shows a list of all users currently registered but not yet checked-in and shows users checked-in but not yet registered
@@ -34,3 +37,6 @@ These commands require the caller to have the "Organizer" role determined by ser
     - Setup event data such as Participant role and announcement messages
 - `/set-organizer-role` - Changes the role designated as the Organizer role
   - Setting an organizer role is required when calling `/setup-server`, so this is only useful if you want to change the role
+
+## Other Commands
+- `/show-event-roles` - Lists designated Organizer and Participant roles Adomin will use
