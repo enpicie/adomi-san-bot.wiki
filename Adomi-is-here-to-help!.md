@@ -17,7 +17,6 @@ These commands require the caller to have the "Organizer" role determined by ser
   - Choose "Start" to allow Adomin to accept check-ins, and choose "End" to stop her from accepting more
 
 ## Check-in and Registration Management
-- `/toggle-check-in` - Pass "Start" or "End" state to start or end check-ins, which tells Adomin to start or stop accepting new check-ins
 - `/show-check-ins` - Shows a list of all currently checked-in users
 - `/show-registered` - Shows a list of all currently registered users
 - `/show-not-checked-in` - Shows a list of all users currently registered but not yet checked-in and shows users checked-in but not yet registered
