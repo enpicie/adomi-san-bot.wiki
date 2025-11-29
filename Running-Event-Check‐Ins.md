@@ -11,3 +11,4 @@ Follow these steps to quickly get set up to use Adomin for handling check-ins fo
 4. If you are running a start.gg-hosted bracket, run `/get-participants-startgg` and provide your start.gg event link to load participants from your bracket
   - Example link: [https://www.start.gg/tournament/midweek-melting-1/event/mbaacc-double-elim](https://www.start.gg/tournament/midweek-melting-1/event/mbaacc-double-elim)
 5. Run `/toggle-check-in` with "Start" state to begin accepting check-ins!
+6. Check [full command documentation](https://github.com/enpicie/adomi-san-bot/wiki/Adomi-is-here-to-help!) for information on what you can do after check-in has started!
