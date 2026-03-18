@@ -2,8 +2,8 @@ Welcome to the adomi-san-bot wiki!
 
 # Documentation
 
-- [Quick Start Guide](./Running-Event-Check‐Ins.md)
-- [Full Command Reference](./Adomi-is-here-to-help!.md)
+- [Quick Start Guide](Running-Event-Check‐Ins)
+- [Full Command Reference](Adomi-is-here-to-help!)
 
 ---
 
@@ -18,4 +18,4 @@ Adomi-san is a Discord bot for managing netplay gaming brackets and tournaments.
 - Send start and end announcements
 - Automatically clean up roles and data when events conclude
 
-Use `/help` in your server for a quick overview, or see the [Full Command Reference](./Adomi-is-here-to-help!.md) for details on every command.
+Use `/help` in your server for a quick overview, or see the [Full Command Reference](Adomi-is-here-to-help!) for details on every command.

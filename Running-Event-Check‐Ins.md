@@ -71,4 +71,4 @@ You can also manually clean up with `/check-in-clear`, `/register-clear`, and `/
 
 ---
 
-For details on every command, see the [Full Command Reference](./Adomi-is-here-to-help!.md).
+For details on every command, see the [Full Command Reference](Adomi-is-here-to-help!).
