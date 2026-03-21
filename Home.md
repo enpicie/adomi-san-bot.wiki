@@ -4,6 +4,7 @@ Welcome to the adomi-san-bot wiki!
 
 - [Quick Start Guide](Running-Event-Check‐Ins)
 - [Full Command Reference](Adomi-is-here-to-help!)
+- [Design Philosophy](Design-Philosophy)
 
 ---
 
