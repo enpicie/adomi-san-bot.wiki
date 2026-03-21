@@ -1,4 +1,4 @@
-# Design Philosophy
+# How It Works: Design Philosophy
 
 ## Registration, Check-in, and Participant Roles
 
@@ -6,7 +6,7 @@ Adomi-san uses three distinct concepts to track event attendance. Each one serve
 
 ---
 
-## How it Works
+## Overview
 
 When you, as an organizer, create an event, you have full control over enabling/disabling registration and check-in. Use registration to track who is expected to be present for your event, and these people can check-in to verify their presence and receive a Participant Role. Use that role to notify event participants.
 
