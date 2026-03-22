@@ -1,4 +1,4 @@
-Adomin reporting for duty ~☆！
+## Adomin reporting for duty ~☆！
 
 <img src="adomin.jpg" width="50%">
 
