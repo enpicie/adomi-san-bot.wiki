@@ -2,7 +2,7 @@ Welcome to the adomi-san-bot wiki!
 
 # Documentation
 
-- [Quick Start Guide](Running-Event-Check‐Ins)
+- [Quick Start Guide](Quick-Start)
 - [Full Command Reference](Adomi-is-here-to-help!)
 - [How It Works: Design Philosophy](Design-Philosophy)
 
@@ -16,6 +16,8 @@ Adomi-san is a Discord bot for managing netplay gaming brackets and tournaments.
 - Create and manage multiple events per server
 - Import participants directly from start.gg bracket links
 - Manage participant registration and event-day check-ins
+- Report bracket set results directly to start.gg
+- Run ongoing leagues tracked via Google Sheets
 - Send start and end announcements
 - Automatically clean up roles and data when events conclude
 
