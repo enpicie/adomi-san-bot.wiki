@@ -1,4 +1,6 @@
-Welcome to the adomi-san-bot wiki!
+Adomin reporting for duty ~☆！
+
+<img src="adomin.jpg" width="50%">
 
 # Documentation
 
@@ -13,6 +15,7 @@ Welcome to the adomi-san-bot wiki!
 Adomi-san is a Discord bot for managing events in Discord, including tournaments hosted on start.gg. She handles the full lifecycle of an event — from creation to cleanup — via Discord events while tracking registered users and letting them check-in to affirm their presence at event time.
 
 **Key features:**
+
 - Create and manage multiple events per server
 - Import participants directly from start.gg bracket links
 - Manage participant registration and event-day check-ins
