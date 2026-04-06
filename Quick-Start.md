@@ -11,52 +11,67 @@ These steps only need to be done once per server.
 1. Create a Discord role for event organizers. Users with this role can run privileged commands. Organizers should be anyone you want to be allowed to manage events in your server.
 2. Run `/setup-server` and provide that role as `organizer_role`.
 3. *(Optional)* Run `/set-default-participant-role` to set a role that gets assigned to users when they check in. This can be used to ping active participants mid-event.
-4. *(Optional)* Run `/setup-notifications` to configure a channel for automated event cleanup notifications.
+4. *(Optional)* Run `/setup-notifications` to configure a channel for notifications such as automated event cleanup or startgg connection notifications..
 
 ---
 
-## Running an Event
+## Running a start.gg Tournament
 
 ### Creating the Event
-
-**Option A — Manual creation:**
-
-Run `/event-create` and fill in the required fields: `event_name`, `event_location`, `start_time`, `end_time`, and `timezone`.
-
-**Option B — Import from start.gg:**
 
 Run `/event-create-startgg` with your bracket link, `end_time`, and `timezone`. Adomi-san will create the event and automatically load all registered entrants into the registration list.
 
 > Example link: `https://www.start.gg/tournament/midweek-melting-1/event/mbaacc-double-elim`
 
-If new entrants sign up after creation, use `/event-refresh-startgg` to re-sync.
+If new entrants sign up after creation, use `/event-refresh-startgg` to re-sync. Data for the event will be cleaned up and the participant role will be removed from all users after the given end time passes.
+
+### On Event Day
+
+1. Open check-in with `/check-in-toggle` (state: **Start**).
+2. Participants run `/check-in` — this marks them as present and assigns the participant role if one is configured.
+  - Note that this does not check the user in on start.gg itself
+3. Use `/check-in-list-absent` (with `ping_users: True`) to ping anyone who hasn't checked in yet.
+  - Recommended to run `/event-refresh-startgg` before this if your registration is open and you may have new entrants to sync.
+4. When check-in is over, run `/check-in-toggle` (state: **End**).
+5. Players can report scores with `/startgg-report-score` (this requires players to have Discord properly linked to start.gg to function correctly).
+
+### After the Event
+
+Adomi-san automatically detects when the Discord scheduled event ends and will:
+- Remove the participant role from all attendees
+- Delete the event data
+- Post a notification to your configured notifications channel
+
+You can also manually clean up with `/check-in-clear`, `/register-clear`, and `/event-delete`.
 
 ---
 
+## Running an Event (e.g. Exhibition, other non-tournament event)
+
+### Creating the Event
+
+Run `/event-create` and fill in the required fields: `event_name`, `event_location`, `start_time`, `end_time`, and `timezone`. Optionally add a description and specified Participant Role.
+
 ### Before the Event
+
+Registration is only used to determine who is expected to check-in at event time. If you have a set of expected participants you want to register, you can run `/register` as an organizer and pass in specific users to register.
+
+To allow users to register themselves:
 
 1. Open registration with `/register-toggle` (state: **Start**) so participants can sign up.
 2. Participants run `/register` to add themselves to the list.
 3. Organizers can check the list any time with `/register-list`.
 
----
+### Check-in Management
 
-### On Event Day
+Primary advantages of check-in are affirming participants are present for the event and assigning a Participant role to all checked-in participants.
 
-1. Close registration with `/register-toggle` (state: **End**) if desired.
-2. Open check-in with `/check-in-toggle` (state: **Start**).
-3. Participants run `/check-in` — this marks them as present and assigns the participant role if one is configured.
-4. Use `/check-in-list-absent` (with `ping_users: True`) to ping anyone who hasn't checked in yet.
-5. When check-in is over, run `/check-in-toggle` (state: **End**).
+One of the main benefits of the Participant role is managing channel access. If you want to use a specific role-gated channel to help plan or run your event, you can make it accessible specifically to users with the Participant role. Participants will then be able to access your channel after checking in.
 
----
-
-### Announcements
-
-- Use `/set-event-message` to write a custom start or end announcement.
-- Use `/announce-event` to send the announcement. Set `ping_participants: True` to mention everyone with the participant role.
-
----
+1. Open check-in with `/check-in-toggle` (state: **Start**).
+2. Participants run `/check-in` — this marks them as present and assigns the participant role if one is configured.
+3. Use `/check-in-list-absent` (with `ping_users: True`) to ping anyone who hasn't checked in yet.
+4. When check-in is over, run `/check-in-toggle` (state: **End**).
 
 ### After the Event
 
