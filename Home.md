@@ -5,7 +5,7 @@
 # Documentation
 
 - [Quick Start Guide](Quick-Start)
-- [Full Command Reference](Adomi-is-here-to-help!)
+- [Full Command Reference](Commands)
 - [How It Works: Design Philosophy](Design-Philosophy)
 
 ---
@@ -31,4 +31,4 @@ Adomi-san is a Discord bot for managing events in Discord, including tournaments
 
 *Note: check-in functionality is managed independent of start.gg's own check-ins.* Adomin is focused on tracking check-in affirmation in Discord, managing check-ins much like an offline event. This does not directly integrate with the check-ins start.gg has in its website.
 
-Use `/help` in your server for a quick overview, or see the [Full Command Reference](Adomi-is-here-to-help!) for details on every command.
+Use `/help` in your server for a quick overview, or see the [Full Command Reference](Commands) for details on every command.
