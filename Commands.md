@@ -33,7 +33,7 @@ Create and manage events. These commands are organizer-only.
 | `/event-configure-reminder` | `event_name`, `send_reminder` | `announcement_role`, `announcement_channel` | Configure the reminder for a specific event. Set `send_reminder` to True to send a reminder announcement 24h before this event. Overrides server defaults for `announcement_role` and `announcement_channel` if provided. |
 | `/event-delete` | `event_name` | — | Delete an event and remove all its data. |
 | `/event-list` | — | — | List all active events for this server. |
-| `/event-create-startgg` | `event_link`, `end_time`, `timezone` | `participant_role` | Create a new event and automatically import registered participants from a start.gg Tournament Event. Example link: `start.gg/tournament/my-tournament/event/bracket-name`. |
+| `/event-create-startgg` | `event_link`, `end_time`, `timezone` | `event_name`, `participant_role` | Create a new event and automatically import registered participants from a start.gg Tournament Event. `event_name` defaults to the start.gg event name if omitted. Example link: `start.gg/tournament/my-tournament/event/bracket-name`. |
 | `/event-update-startgg` | `event_name`, `event_link`, `end_time`, `timezone` | `participant_role` | Link an existing event to a start.gg Tournament Event and refresh its participant data. |
 | `/event-refresh-startgg` | `event_name` | — | Re-sync the registered participant list from the linked start.gg event. Use this if new entrants have signed up since the event was created. |
 
@@ -65,17 +65,6 @@ Confirm attendance on event day. Checking in assigns the participant role if one
 | `/check-in-remove` | Organizer | `event_name`, `user` | — | Remove a specific user from the check-in list and queue removal of the participant role if one is set. |
 | `/check-in-clear` | Organizer | `event_name` | — | Clear the entire check-in list and remove the participant role from all checked-in users. |
 | `/check-in-toggle` | Organizer | `event_name`, `state` | — | Open or close check-in. `state`: **Start** or **End**. |
-
----
-
-## Announcement Commands
-
-Send event announcements to chat. Organizer-only.
-
-| Command | Required params | Optional params | Description |
-| --- | --- | --- | --- |
-| `/announce-event` | `announce_type`, `ping_participants` | — | Send a start or end announcement for the current event. `announce_type`: **start** or **end**. Set `ping_participants` to True to ping the participant role in the announcement. |
-| `/set-event-message` | `announce_type` | `message_text` | Set the custom text for a start or end announcement. `announce_type`: **start** or **end**. Leave `message_text` blank to reset to default. |
 
 ---
 
